@@ -14,7 +14,13 @@ Welcome to the short-story-blog-mern wiki:>
 
 MongoDB API와 express의 조화가 잘 이루어지지 않고 있는 것 같다. 서버는 무사히 쉽게? 연결되었는데 그 다음 고비인 CRUD에 며칠째 매달리고 있다.
 
-- [ ] JSON 받아와서 데이터 그리기 : CRUD
+- [X] JSON 받아와서 데이터 그리기 : CRUD
+
+***0726:>***
+
+![screencapture-localhost-3001-record-2022-07-26-14_10_03](https://user-images.githubusercontent.com/66970178/180928266-efd5e52b-d42d-4c6d-a8e5-709286151743.png)
+
+데이터 받아와서 그리기 성공. 테스트 성공했으니 이제 본진으로 돌아가야겠다.
 
 ### Reference:>
 [mern-stack-tutorial](https://www.mongodb.com/languages/mern-stack-tutorial)
